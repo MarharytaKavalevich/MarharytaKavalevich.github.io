@@ -15,7 +15,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" data-scroll="top">
-        <span class="brand-name">Marharyta <em>Kavalevich</em></span>
+        <span class="brand-name">Marharyta Kavalevich</span>
       </a>
       <nav class="nav">
         <a href="#work" data-scroll="work">Selected Work</a>
@@ -27,19 +27,16 @@
 
   <!-- Split Editorial Hero (Text Left & Above, Visual Right & Lower) -->
   <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <p class="eyebrow">Santa Monica College · ART 10C Digital Media</p>
-        <h1>Structure, form, and <em>visual systems</em> shaped with intention.</h1>
-        <p class="hero-sub">
-          A chronological archive of digital media works—spanning media theory, surrealist photo compositing, health-tech vector identity, art history video, algorithmic Processing sketches, and 3D modeling.
-        </p>
-      </div>
-      <div class="hero-visual">
-        <div class="hero-image-frame">
-          <img src="images/blender-render.jpg" alt="Futuristic Thermal Node 3D Render" />
-        </div>
-      </div>
+    <div class="hero-bg-layer">
+      <img src="images/blender-render.jpg" alt="Futuristic Thermal Node 3D Render" />
+      <div class="hero-fade"></div>
+    </div>
+    <div class="container hero-content">
+      <p class="eyebrow">Santa Monica College · ART 10C Digital Media</p>
+      <h1>Structure, form, and <em>visual systems</em> shaped with intention.</h1>
+      <p class="hero-sub">
+        A chronological archive of digital media works—spanning media theory, surrealist photo compositing, health-tech vector identity, art history video, algorithmic Processing sketches, and 3D modeling.
+      </p>
     </div>
   </section>
 
@@ -145,17 +142,17 @@
           <article class="project-card featured" data-category="coding">
             <div class="triptych-grid">
               <div class="media-wrapper" data-lightbox="images/matrix-paper.jpg" data-caption="05A / Shapes in the Matrix — Hand-Drawn Graph Paper Coordinate Plan (1 square = 10px)">
-                <img src="images/matrix-paper.jpg" alt="Hand-drawn graph paper sketch of layered mountains and sun" loading="lazy" />
+                <img class="crop-paper" src="images/matrix-paper.jpg" alt="Hand-drawn graph paper sketch of layered mountains and sun" loading="lazy" />
                 <span class="triptych-label">01 · Graph Paper</span>
                 <span class="zoom-badge">Enlarge ↗</span>
               </div>
               <div class="media-wrapper" data-lightbox="images/matrix-code.png" data-caption="05B / Shapes in the Matrix — Processing Source Code">
-                <img src="images/matrix-code.png" alt="Processing code translating grid coordinates into primitives" loading="lazy" />
+                <img class="crop-code" src="images/matrix-code.png" alt="Processing code translating grid coordinates into primitives" loading="lazy" />
                 <span class="triptych-label">02 · Processing Code</span>
                 <span class="zoom-badge">Enlarge ↗</span>
               </div>
               <div class="media-wrapper" data-lightbox="images/matrix-sketch.png" data-caption="05C / Shapes in the Matrix — Rendered 600×400 Pixel Output">
-                <img src="images/matrix-sketch.png" alt="Rendered geometric mountain landscape with warm sunset sky" loading="lazy" />
+                <img class="crop-sketch" src="images/matrix-sketch.png" alt="Rendered geometric mountain landscape with warm sunset sky" loading="lazy" />
                 <span class="triptych-label">03 · Rendered Output</span>
                 <span class="zoom-badge">Enlarge ↗</span>
               </div>
@@ -226,7 +223,7 @@
               <p>
                 Designed, structured, and deployed from scratch using semantic HTML5, responsive CSS Grid, and vanilla JavaScript (interactive lightbox, category filtering, modal readers, and clean URL routing) hosted via GitHub Pages.
               </p>
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-action-btn">
+              <a href="https://github.com/MarharytaKavalevich/MarharytaKavalevich.github.io" target="_blank" rel="noopener noreferrer" class="text-action-btn">
                 View Source Repository on GitHub ↗
               </a>
             </div>
@@ -264,14 +261,16 @@
             <div class="skill-group">
               <span class="skill-group-label">Tools &amp; Software</span>
               <div class="disciplines tools-list">
-                <span>Figma</span>
                 <span>Photoshop</span>
                 <span>Illustrator</span>
                 <span>InDesign</span>
                 <span>Premiere Pro</span>
+                <span>Figma</span>
+                <span>AutoCAD</span>
                 <span>Blender 3D</span>
                 <span>Processing</span>
-                <span>AutoCAD</span>
+                <span>VS Code</span>
+                <span>GitHub</span>
               </div>
             </div>
           </div>
