@@ -15,11 +15,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" data-scroll="top">
-        <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <rect x="1" y="1" width="30" height="30" stroke="currentColor" stroke-width="1.2"/>
-          <path d="M8 23V9L16 18L24 9V23" stroke="currentColor" stroke-width="1.4"/>
-        </svg>
-        <span class="brand-name">Marharyta Kavalevich</span>
+        <span class="brand-name">Marharyta <em>Kavalevich</em></span>
       </a>
       <nav class="nav">
         <a href="#work" data-scroll="work">Selected Work</a>
@@ -29,19 +25,21 @@
     </div>
   </header>
 
-  <!-- Full-Bleed Cinema Hero -->
+  <!-- Split Editorial Hero (Text Left & Above, Visual Right & Lower) -->
   <section class="hero">
-    <div class="hero-media">
-      <img src="images/blender-render.jpg" alt="Futuristic Thermal Node 3D Render" />
-      <div class="hero-overlay"></div>
-    </div>
-    <div class="container hero-content">
-      <p class="eyebrow">Santa Monica College · ART 10C Digital Media</p>
-      <h1>Structure, form, and <em>visual systems</em> shaped with intention.</h1>
-      <p class="hero-sub">
-        A chronological archive of digital media works—spanning media theory, surrealist photo compositing, health-tech vector identity, art history video, algorithmic Processing sketches, and 3D modeling.
-      </p>
-      <a href="#work" class="hero-cta" data-scroll="work">Explore Archive <span>↓</span></a>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="eyebrow">Santa Monica College · ART 10C Digital Media</p>
+        <h1>Structure, form, and <em>visual systems</em> shaped with intention.</h1>
+        <p class="hero-sub">
+          A chronological archive of digital media works—spanning media theory, surrealist photo compositing, health-tech vector identity, art history video, algorithmic Processing sketches, and 3D modeling.
+        </p>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <img src="images/blender-render.jpg" alt="Futuristic Thermal Node 3D Render" />
+        </div>
+      </div>
     </div>
   </section>
 
@@ -151,13 +149,13 @@
                 <span class="triptych-label">01 · Graph Paper</span>
                 <span class="zoom-badge">Enlarge ↗</span>
               </div>
-              <div class="media-wrapper" data-lightbox="images/matrix-code.jpg" data-caption="05B / Shapes in the Matrix — Processing Source Code">
-                <img src="images/matrix-code.jpg" alt="Processing code translating grid coordinates into primitives" loading="lazy" />
+              <div class="media-wrapper" data-lightbox="images/matrix-code.png" data-caption="05B / Shapes in the Matrix — Processing Source Code">
+                <img src="images/matrix-code.png" alt="Processing code translating grid coordinates into primitives" loading="lazy" />
                 <span class="triptych-label">02 · Processing Code</span>
                 <span class="zoom-badge">Enlarge ↗</span>
               </div>
-              <div class="media-wrapper" data-lightbox="images/matrix-sketch.jpg" data-caption="05C / Shapes in the Matrix — Rendered 600×400 Pixel Output">
-                <img src="images/matrix-sketch.jpg" alt="Rendered geometric mountain landscape with warm sunset sky" loading="lazy" />
+              <div class="media-wrapper" data-lightbox="images/matrix-sketch.png" data-caption="05C / Shapes in the Matrix — Rendered 600×400 Pixel Output">
+                <img src="images/matrix-sketch.png" alt="Rendered geometric mountain landscape with warm sunset sky" loading="lazy" />
                 <span class="triptych-label">03 · Rendered Output</span>
                 <span class="zoom-badge">Enlarge ↗</span>
               </div>
@@ -250,15 +248,32 @@
             I am an Art major in my third semester at Santa Monica College, working at the intersection of fine art foundations, human-centered interaction design, and technical systems.
           </p>
           <p class="body-statement">
-            Before relocating to Los Angeles, I worked as a thermal power engineer designing industrial boiler systems and district heating networks, and later as a database specialist in healthcare IT. At SMC, my coursework bridges traditional observation—figure drawing, studio drawing, and photography—with digital product design (UX, mobile interfaces, digital media, and creative coding), exploring how clarity, structure, and visual craft make complex systems intuitive.
+            Before relocating to Los Angeles, I worked as a thermal power engineer designing industrial boiler systems and district heating networks, and later in healthcare and IT. At SMC, my coursework bridges traditional observation—figure drawing, studio drawing, and photography—with digital product design (UX, mobile interfaces, and digital media), exploring how clarity, structure, and visual craft make complex systems intuitive.
           </p>
-          <div class="disciplines">
-            <span>UX &amp; Mobile Design</span>
-            <span>Drawing &amp; Figure Study</span>
-            <span>Photography</span>
-            <span>Photoshop &amp; Illustrator</span>
-            <span>Processing</span>
-            <span>Blender 3D</span>
+
+          <div class="skills-groups">
+            <div class="skill-group">
+              <span class="skill-group-label">Focus Areas</span>
+              <div class="disciplines">
+                <span>UX &amp; Mobile Design</span>
+                <span>Drawing &amp; Figure Study</span>
+                <span>Photography</span>
+                <span>Digital Media</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <span class="skill-group-label">Tools &amp; Software</span>
+              <div class="disciplines tools-list">
+                <span>Figma</span>
+                <span>Photoshop</span>
+                <span>Illustrator</span>
+                <span>InDesign</span>
+                <span>Premiere Pro</span>
+                <span>Blender 3D</span>
+                <span>Processing</span>
+                <span>AutoCAD</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -312,7 +327,7 @@
           This extension fundamentally changes the pace and pattern of creative work. The pace of production accelerates dramatically: a designer can generate hundreds of visual concepts in minutes, and a writer can produce multiple drafts instantly. This shifts the human role from hands-on maker to curator and editor, altering the pattern of creative workflows. Furthermore, AI changes the scale of creation by making complex tools more accessible; individuals can now produce work across multiple mediums — writing, image-making, coding — without mastering each craft individually.
         </p>
         <p>
-          These structural effects occur regardless of the specific content AI generates. The medium itself fosters a new form of human-machine collaboration, reshaping our relationship with knowledge creation. It externalizes internal cognitive processes, making reflection and brainstorming a visible, interactive dialogue. Additionally, AI changes the structure of attention: instead of working deeply on a single project, users shift between multiple generated options, transforming the creative thinking process itself. This can lead to dependence on algorithmic tools, potentially affecting cognitive habits — such as deep reading and independent idea generation. Following McLuhan's logic, the "message" of generative AI is not the images or text it produces, but the new scale of creative possibility and the accelerated pace of production it introduces into human affairs.
+          These structural effects occur regardless of the specific content AI generates. The medium itself fosters a new form of human-machine collaboration, reshaping our relationship with knowledge creation. It externalizes internal cognitive processes, making reflection and brainstorming a visible, interactive dialogue. Additionally, AI changes the structure of attention: instead of working deeply on a single project, users shift between multiple generated options, transforming the creative thinking process itself. Following McLuhan's logic, the "message" of generative AI is not the images or text it produces, but the new scale of creative possibility and the accelerated pace of production it introduces into human affairs.
         </p>
       </div>
     </div>
