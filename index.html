@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marharyta Kavalevich — Digital Media &amp; Design Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Marharyta Kavalevich<span>.</span></a>
+      <nav class="nav">
+        <a href="#work">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Introduction -->
+    <section class="hero container">
+      <p class="eyebrow">Santa Monica College · Digital Media &amp; Design</p>
+      <h1>Bridging engineering precision, human-centered systems, and visual storytelling.</h1>
+      <p class="hero-sub">
+        A collection of digital media assignments spanning 3D modeling, creative coding, vector identity, digital collage, and motion—informed by a background in thermal engineering and healthcare IT.
+      </p>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section id="work" class="work-section container">
+      <div class="section-header">
+        <h2>Course Projects</h2>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="3d">3D Modeling</button>
+          <button class="filter-btn" data-filter="coding">Creative Coding</button>
+          <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+          <button class="filter-btn" data-filter="media">Video</button>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Project 1: Blender -->
+        <article class="project-card" data-category="3d">
+          <div class="media-wrapper" data-lightbox="images/blender-render.jpg" data-caption="Futuristic Thermal Node — 3D Modeling &amp; Rendering in Blender (Cycles)">
+            <img src="images/blender-render.jpg" alt="3D render of a brass and graphite thermal pipe node with amber glow" loading="lazy" />
+            <span class="zoom-badge">Click to enlarge</span>
+          </div>
+          <div class="card-body">
+            <span class="tag">Blender · 3D Modeling</span>
+            <h3>Futuristic Thermal Node</h3>
+            <p>
+              An industrial sculptural object inspired by district heating networks. Modeled in Blender using Bezier curves, Array and Boolean modifiers, multi-material PBR shading, and studio lighting.
+            </p>
+          </div>
+        </article>
+
+        <!-- Project 2: Creative Coding Video -->
+        <article class="project-card" data-category="coding">
+          <div class="media-wrapper video-wrapper">
+            <video controls preload="metadata">
+              <source src="media/creative-coding.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="card-body">
+            <span class="tag">Creative Coding · Motion</span>
+            <h3>Generative Algorithmic Study</h3>
+            <p>
+              A code-driven visual sequence exploring geometric rules, rhythmic motion, and programmatic variation to generate dynamic visual forms.
+            </p>
+          </div>
+        </article>
+
+        <!-- Project 3: Logo Design -->
+        <article class="project-card" data-category="graphic">
+          <div class="media-wrapper" data-lightbox="images/logo.jpg" data-caption="Vector Brand Mark &amp; Identity Study in Adobe Illustrator">
+            <img src="images/logo.jpg" alt="Custom geometric vector logo mark" loading="lazy" />
+            <span class="zoom-badge">Click to enlarge</span>
+          </div>
+          <div class="card-body">
+            <span class="tag">Illustrator · Identity</span>
+            <h3>Santa Monica Pier Visual Mark</h3>
+            <p>
+              A minimalist vector logo combining coastal iconography with custom typography, refined for clarity and legibility across large-format and 16×16px digital scales.
+            </p>
+          </div>
+        </article>
+
+        <!-- Project 4: Digital Collage -->
+        <article class="project-card" data-category="graphic">
+          <div class="media-wrapper" data-lightbox="images/collage.jpg" data-caption="Digital Collage — Layer Masking, Color Grading &amp; Composition">
+            <img src="images/collage.jpg" alt="Layered digital collage artwork" loading="lazy" />
+            <span class="zoom-badge">Click to enlarge</span>
+          </div>
+          <div class="card-body">
+            <span class="tag">Photoshop · Digital Collage</span>
+            <h3>Layered Visual Narrative</h3>
+            <p>
+              A composite artwork constructed in Adobe Photoshop using non-destructive layer masks, tonal adjustments, texture blending, and balanced visual hierarchy.
+            </p>
+          </div>
+        </article>
+
+        <!-- Project 5: Video Project -->
+        <article class="project-card" data-category="media">
+          <div class="media-wrapper video-wrapper">
+            <video controls preload="metadata">
+              <source src="media/video.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="card-body">
+            <span class="tag">Video · Storytelling</span>
+            <h3>Digital Media Video Project</h3>
+            <p>
+              A short-form video production combining visual sequencing, pacing, audio design, and narrative structure developed for the digital media course.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section container">
+      <div class="about-grid">
+        <div>
+          <h2>About</h2>
+        </div>
+        <div class="about-content">
+          <p>
+            I am a designer and student at Santa Monica College transitioning from a background in thermal power engineering and healthcare database systems into Interaction Design (IxD) and Human-Centered Design.
+          </p>
+          <p>
+            My work combines analytical problem-solving with visual craft—exploring how digital tools, physical interfaces, and thoughtful visual systems can make complex technology intuitive and accessible.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Marharyta Kavalevich · Built with HTML, CSS &amp; JavaScript</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Interactive Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close enlarged image">&times;</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
