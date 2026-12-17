@@ -797,16 +797,17 @@ body {
 }
 /* === FINAL DESIGN REFINEMENTS === */
 
-/* 1. Straight, single-color editorial wordmark */
+/* 1. Clean modern sans-serif wordmark (like Audemars Piguet) */
 .brand-name {
-  font-family: var(--font-serif);
-  font-size: 1.65rem;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
   font-weight: 500;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
   color: var(--text-light);
 }
 
-/* 2. Hero background shifted lower & right with seamless black fade */
+/* 2. Hero aligned strictly to left container line + lowered right background */
 .hero {
   position: relative;
   min-height: 85vh;
@@ -846,10 +847,16 @@ body {
 .hero-content {
   position: relative;
   z-index: 1;
-  max-width: 760px;
+  width: 100%;
+  max-width: 780px;
+  margin: 0; /* Aligns strictly with left edge of container & logo */
 }
 
-/* 3. Show square PULSE+ logo completely with white padding */
+/* 3. Clean white background without black border for PULSE+ logo */
+.project-card[data-category="graphic"]:not(.featured) {
+  border-color: transparent;
+}
+
 .project-card[data-category="graphic"]:not(.featured) .media-wrapper {
   background: #ffffff;
 }
@@ -859,9 +866,14 @@ body {
   padding: 16px;
 }
 
-/* 4. Custom framing for the 3 Matrix images */
+/* 4. Smooth subtle zoom on hover for Graph Paper sketch */
 .crop-paper {
-  transform: scale(1.14);
+  transform: scale(1.12);
+  transition: transform 0.6s ease;
+}
+
+.project-card:hover .media-wrapper:hover .crop-paper {
+  transform: scale(1.15);
 }
 
 .crop-code {

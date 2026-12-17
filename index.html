@@ -31,12 +31,14 @@
       <img src="images/blender-render.jpg" alt="Futuristic Thermal Node 3D Render" />
       <div class="hero-fade"></div>
     </div>
-    <div class="container hero-content">
-      <p class="eyebrow">Santa Monica College · ART 10C Digital Media</p>
-      <h1>Structure, form, and <em>visual systems</em> shaped with intention.</h1>
-      <p class="hero-sub">
-        A chronological archive of digital media works—spanning media theory, surrealist photo compositing, health-tech vector identity, art history video, algorithmic Processing sketches, and 3D modeling.
-      </p>
+    <div class="container">
+      <div class="container hero-content">
+        <p class="eyebrow">Santa Monica College · ART 10C Digital Media</p>
+        <h1>Structure, form, and <em>visual systems</em> shaped with intention.</h1>
+        <p class="hero-sub">
+          A chronological archive of digital media works—spanning media theory, surrealist photo compositing, health-tech vector identity, art history video, algorithmic Processing sketches, and 3D modeling.
+        </p>
+      </div>
     </div>
   </section>
 
@@ -122,7 +124,7 @@
           <article class="project-card" data-category="video">
             <div class="media-wrapper video-wrapper">
               <video controls preload="metadata">
-                <source src="media/video.mp4" type="video/mp4" />
+                <source src="media/video.mp4#t=2" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -185,6 +187,7 @@
               </div>
               <h3>Variables &amp; Conditionals: Day-to-Night Cycle</h3>
               <p>
+                <button class="text-action-btn" data-modal="anim-code-modal">Inspect Animated Code ↗</button>
                 An animated evolution of the mountain matrix sketch using <code>setup()</code> and <code>draw()</code>. State variables (<code>sunY</code>, <code>sunSpeed</code>, <code>isPaused</code>) and conditional logic drive the sun’s vertical motion, trigger timed pauses at zenith and horizon, and shift the sky palette from warm sunset to deep night.
               </p>
             </div>
