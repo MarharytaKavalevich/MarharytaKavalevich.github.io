@@ -1006,14 +1006,20 @@ footer {
 .media-wrapper:hover .crop-paper {
   transform: scale(1.15) !important;
 }
-/* === REMOVE BLACK LETTERBOX BARS AROUND PULSE+ LOGO === */
+/* === CROP OUT INNER BLACK BORDER OF PULSE+ LOGO === */
 .project-card[data-category="graphic"]:not(.featured) .media-wrapper {
   background-color: #ffffff !important;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 16 / 10 !important;
+  overflow: hidden !important;
 }
 
 .project-card[data-category="graphic"]:not(.featured) .media-wrapper img {
   object-fit: contain !important;
-  padding: 24px !important;
+  padding: 0 !important;
   background-color: #ffffff !important;
+  transform: scale(1.06) !important;
+}
+
+.project-card[data-category="graphic"]:not(.featured) .media-wrapper:hover img {
+  transform: scale(1.09) !important;
 }
