@@ -114,7 +114,7 @@ footer {
   color: var(--gold);
 }
 
-/* Hero Section (Supports both hero-bg-layer & hero-media) */
+/* Hero Section */
 .hero {
   position: relative;
   min-height: 85vh;
@@ -260,17 +260,20 @@ footer {
   font-weight: 600;
 }
 
+/* Strict minmax(0, 1fr) prevents any image from ever blowing out grid width */
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 48px 36px;
 }
 
 .project-card {
+  min-width: 0;
   background: var(--surface-dark);
   border: 1px solid var(--border-dark);
   display: flex;
   flex-direction: column;
+  overflow: hidden;
   transition: border-color 0.3s ease;
 }
 
@@ -393,7 +396,7 @@ footer {
 /* Triptych Grid (Shapes in the Matrix) */
 .triptych-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 2px;
   background: var(--border-dark);
 }
@@ -431,7 +434,7 @@ footer {
   object-position: right center;
 }
 
-/* PULSE+ Logo Clean White Container */
+/* PULSE+ Logo Clean White Container without Layout Stretch */
 .project-card[data-category="graphic"]:not(.featured) {
   border-color: transparent;
 }
@@ -439,21 +442,18 @@ footer {
 .project-card[data-category="graphic"]:not(.featured) .media-wrapper {
   background-color: #ffffff;
   aspect-ratio: 16 / 10;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .project-card[data-category="graphic"]:not(.featured) .media-wrapper img {
-  width: auto;
-  height: 104%;
-  max-width: none;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
-  transform: scale(1);
+  clip-path: inset(2.5%);
+  transform: scale(1.04);
 }
 
 .project-card[data-category="graphic"]:not(.featured) .media-wrapper:hover img {
-  transform: scale(1.03);
+  transform: scale(1.07);
 }
 
 /* Card Body */
