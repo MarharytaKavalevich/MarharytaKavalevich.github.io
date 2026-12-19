@@ -36,6 +36,12 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+img,
+video {
+  max-width: 100%;
+  display: block;
+}
+
 header,
 section,
 main,
@@ -108,7 +114,7 @@ footer {
   color: var(--gold);
 }
 
-/* Hero Section */
+/* Hero Section (Supports both hero-bg-layer & hero-media) */
 .hero {
   position: relative;
   min-height: 85vh;
@@ -119,7 +125,8 @@ footer {
   overflow: hidden;
 }
 
-.hero-bg-layer {
+.hero-bg-layer,
+.hero-media {
   position: absolute;
   top: 26%;
   right: 0;
@@ -129,7 +136,8 @@ footer {
   pointer-events: none;
 }
 
-.hero-bg-layer img {
+.hero-bg-layer img,
+.hero-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -137,7 +145,8 @@ footer {
   opacity: 0.72;
 }
 
-.hero-fade {
+.hero-fade,
+.hero-overlay {
   position: absolute;
   inset: 0;
   background:
@@ -329,6 +338,7 @@ footer {
 /* Media Containers */
 .media-wrapper {
   position: relative;
+  width: 100%;
   aspect-ratio: 16 / 10;
   background: #070809;
   overflow: hidden;
@@ -798,7 +808,8 @@ footer {
 
 /* Mobile Responsive */
 @media (max-width: 820px) {
-  .hero-bg-layer {
+  .hero-bg-layer,
+  .hero-media {
     display: none;
   }
 
