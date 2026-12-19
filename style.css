@@ -971,3 +971,38 @@ footer {
     max-width: 100%;
   }
 }
+/* === HOVER ZOOM & PULSE+ BORDER FIXES === */
+
+/* 1. Remove hairline border around PULSE+ card on desktop & hover */
+.project-card[data-category="graphic"]:not(.featured),
+.project-card[data-category="graphic"]:not(.featured):hover {
+  border: none !important;
+}
+
+/* 2. Prevent badges from blocking hover near the bottom edge */
+.zoom-badge,
+.triptych-label {
+  pointer-events: none;
+}
+
+/* 3. Smooth, subtle zoom ONLY when hovering directly over any image */
+.project-card:hover .media-wrapper img {
+  transform: none;
+}
+
+.media-wrapper img {
+  transition: transform 0.5s ease !important;
+}
+
+.media-wrapper:hover img {
+  transform: scale(1.03) !important;
+}
+
+/* 4. Gentle zoom for Graph Paper (from 1.12 to 1.15, matching neighbors) */
+.media-wrapper .crop-paper {
+  transform: scale(1.12) !important;
+}
+
+.media-wrapper:hover .crop-paper {
+  transform: scale(1.15) !important;
+}
