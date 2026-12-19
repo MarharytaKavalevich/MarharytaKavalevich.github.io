@@ -1006,3 +1006,14 @@ footer {
 .media-wrapper:hover .crop-paper {
   transform: scale(1.15) !important;
 }
+/* === REMOVE BLACK LETTERBOX BARS AROUND PULSE+ LOGO === */
+.project-card[data-category="graphic"]:not(.featured) .media-wrapper {
+  background-color: #ffffff !important;
+  aspect-ratio: 1 / 1;
+}
+
+.project-card[data-category="graphic"]:not(.featured) .media-wrapper img {
+  object-fit: contain !important;
+  padding: 24px !important;
+  background-color: #ffffff !important;
+}
